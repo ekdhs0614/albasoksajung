@@ -1,0 +1,511 @@
+.community-detail-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5ede3 0%, #f0e6d8 100%);
+  padding: 40px 20px;
+}
+
+.detail-wrapper {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* 헤더 */
+.detail-header {
+  margin-bottom: 30px;
+}
+
+.back-button {
+  padding: 10px 16px;
+  background: white;
+  border: 2px solid #e0d0c0;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #666;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.back-button:hover {
+  border-color: #c9a876;
+  color: #c9a876;
+  transform: translateX(-4px);
+}
+
+/* 게시글 */
+.post-article {
+  background: white;
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  margin-bottom: 30px;
+}
+
+.post-header {
+  margin-bottom: 30px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid #f0e6d8;
+}
+
+.post-title-section {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.post-title {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+  color: #333;
+}
+
+.post-category {
+  font-size: 13px;
+  background: linear-gradient(135deg, #c9a876 0%, #b89968 100%);
+  color: white;
+  padding: 6px 12px;
+  border-radius: 12px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+}
+
+.post-meta {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.meta-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.meta-label {
+  color: #999;
+  font-weight: 500;
+}
+
+.meta-value {
+  color: #333;
+  font-weight: 600;
+}
+
+/* 게시글 내용 */
+.post-content {
+  margin-bottom: 30px;
+  line-height: 1.8;
+}
+
+.post-content p {
+  margin: 0;
+  font-size: 16px;
+  color: #555;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+/* 게시글 액션 */
+.post-actions {
+  display: flex;
+  gap: 12px;
+  padding-top: 20px;
+  border-top: 1px solid #f0e6d8;
+}
+
+.action-btn {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 16px;
+  background: #f5ede3;
+  border: 2px solid #e0d0c0;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #666;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.action-btn:hover {
+  border-color: #c9a876;
+  color: #c9a876;
+  background: white;
+}
+
+.action-btn.active {
+  background: linear-gradient(135deg, #c9a876 0%, #b89968 100%);
+  border-color: #c9a876;
+  color: white;
+}
+
+.action-icon {
+  font-size: 16px;
+}
+
+.action-text {
+  display: none;
+}
+
+.action-count {
+  font-size: 12px;
+}
+
+@media (min-width: 600px) {
+  .action-text {
+    display: inline;
+  }
+}
+
+/* 댓글 섹션 */
+.comments-section {
+  background: white;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.comments-title {
+  margin: 0 0 24px 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: #333;
+}
+
+/* 댓글 작성 폼 */
+.comment-form {
+  margin-bottom: 30px;
+  padding-bottom: 30px;
+  border-bottom: 2px solid #f0e6d8;
+}
+
+.comment-textarea {
+  width: 100%;
+  padding: 12px 16px;
+  border: 2px solid #e0d0c0;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: inherit;
+  resize: vertical;
+  transition: all 0.3s ease;
+  margin-bottom: 12px;
+}
+
+.comment-textarea:focus {
+  outline: none;
+  border-color: #c9a876;
+  box-shadow: 0 0 0 3px rgba(201, 168, 118, 0.1);
+}
+
+.comment-submit-btn {
+  width: 100%;
+  padding: 12px 16px;
+  background: linear-gradient(135deg, #c9a876 0%, #b89968 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.comment-submit-btn:hover:not(:disabled) {
+  background: linear-gradient(135deg, #b89968 0%, #a68860 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(201, 168, 118, 0.3);
+}
+
+.comment-submit-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* 댓글 목록 */
+.comments-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.comment-item {
+  padding: 16px;
+  background: #faf7f3;
+  border-radius: 8px;
+  border-left: 4px solid #c9a876;
+}
+
+.comment-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.comment-author {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+}
+
+.comment-date {
+  font-size: 12px;
+  color: #999;
+}
+
+.comment-content {
+  margin: 0 0 12px 0;
+  font-size: 14px;
+  color: #555;
+  line-height: 1.6;
+}
+
+.comment-footer {
+  display: flex;
+  gap: 12px;
+}
+
+.comment-like-btn,
+.comment-reply-btn {
+  padding: 6px 12px;
+  background: white;
+  border: 1px solid #e0d0c0;
+  border-radius: 6px;
+  font-size: 12px;
+  color: #666;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.comment-like-btn:hover,
+.comment-reply-btn:hover {
+  border-color: #c9a876;
+  color: #c9a876;
+  background: #f5ede3;
+}
+
+/* 댓글 없음 */
+.no-comments {
+  padding: 40px 20px;
+  text-align: center;
+  background: #faf7f3;
+  border-radius: 8px;
+}
+
+.no-comments p {
+  margin: 0;
+  font-size: 14px;
+  color: #999;
+}
+
+/* 댓글 작성 헤더 */
+.comment-form-header {
+  margin-bottom: 12px;
+}
+
+.nickname-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  padding: 8px 12px;
+  background: #f8f9fa;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+.nickname-toggle:hover {
+  background: #e9ecef;
+}
+
+.nickname-toggle input[type="checkbox"] {
+  cursor: pointer;
+  width: 18px;
+  height: 18px;
+}
+
+.toggle-text {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+}
+
+.nickname-notice {
+  display: inline-block;
+  padding: 8px 12px;
+  background: #fff3cd;
+  border-radius: 20px;
+  font-size: 13px;
+  color: #856404;
+  font-weight: 600;
+}
+
+/* 로딩 */
+.loading-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  gap: 20px;
+}
+
+.spinner {
+  width: 50px;
+  height: 50px;
+  border: 4px solid #f0f0f0;
+  border-top: 4px solid #c9a876;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.loading-container p {
+  font-size: 14px;
+  color: #999;
+  font-weight: 500;
+}
+
+/* 찾을 수 없음 */
+.not-found {
+  max-width: 600px;
+  margin: 60px auto;
+  text-align: center;
+  padding: 40px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.not-found h2 {
+  margin: 0 0 24px 0;
+  font-size: 22px;
+  color: #333;
+}
+
+.not-found .back-btn {
+  padding: 12px 24px;
+  background: linear-gradient(135deg, #c9a876 0%, #b89968 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.not-found .back-btn:hover {
+  background: linear-gradient(135deg, #b89968 0%, #a68860 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(201, 168, 118, 0.3);
+}
+
+/* CommunityDetail 다크모드 */
+[data-theme="dark"] .post-title {
+  color: #333 !important;
+}
+
+[data-theme="dark"] .meta-value {
+  color: #333 !important;
+}
+
+[data-theme="dark"] .post-content p {
+  color: #333 !important;
+}
+
+[data-theme="dark"] .comments-title {
+  color: #333 !important;
+}
+
+[data-theme="dark"] .comment-author {
+  color: #333 !important;
+}
+
+[data-theme="dark"] .comment-content {
+  color: #333 !important;
+}
+
+[data-theme="dark"] .toggle-text {
+  color: #333 !important;
+}
+
+[data-theme="dark"] .loading-container p,
+[data-theme="dark"] .no-comments p {
+  color: #ccc !important;
+}
+
+[data-theme="dark"] .not-found h2 {
+  color: #333 !important;
+}
+
+/* 반응형 */
+@media (max-width: 768px) {
+  .community-detail-container {
+    padding: 20px 16px;
+  }
+
+  .post-article {
+    padding: 24px;
+  }
+
+  .post-title {
+    font-size: 22px;
+  }
+
+  .comments-section {
+    padding: 20px;
+  }
+
+  .post-meta {
+    gap: 12px;
+  }
+
+  .meta-item {
+    font-size: 13px;
+  }
+
+  .action-btn {
+    padding: 10px 12px;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .post-title {
+    font-size: 18px;
+  }
+
+  .post-actions {
+    gap: 8px;
+  }
+
+  .action-btn {
+    padding: 8px 10px;
+    font-size: 11px;
+  }
+
+  .action-count {
+    display: none;
+  }
+
+  .comment-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+}

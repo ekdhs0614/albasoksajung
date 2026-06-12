@@ -1,0 +1,181 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* 기본 링크 스타일 */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* 버튼 기본 스타일 */
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* 입력 필드 기본 스타일 */
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+/* 스크롤바 스타일 */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+/* ========== 다크모드 전역 스타일 (최고 우선순위) ========== */
+html[data-theme="dark"],
+html[data-theme="dark"] body {
+  background-color: #2c2620 !important;
+  color: #f5efe6 !important;
+}
+
+/* 모든 요소의 텍스트 색상 강제 변경 - 최우선 */
+html[data-theme="dark"] * {
+  color: #f5efe6 !important;
+}
+
+/* 지도는 다크모드 스타일 제외 */
+html[data-theme="dark"] .kakao-map-wrapper,
+html[data-theme="dark"] .kakao-map-wrapper *,
+html[data-theme="dark"] #map,
+html[data-theme="dark"] #map *,
+html[data-theme="dark"] .map-section,
+html[data-theme="dark"] .map-section * {
+  color: initial !important;
+  background: initial !important;
+  filter: none !important;
+}
+
+html[data-theme="dark"] div,
+html[data-theme="dark"] span,
+html[data-theme="dark"] p,
+html[data-theme="dark"] h1,
+html[data-theme="dark"] h2,
+html[data-theme="dark"] h3,
+html[data-theme="dark"] h4,
+html[data-theme="dark"] h5,
+html[data-theme="dark"] h6,
+html[data-theme="dark"] label,
+html[data-theme="dark"] a,
+html[data-theme="dark"] li,
+html[data-theme="dark"] td,
+html[data-theme="dark"] th,
+html[data-theme="dark"] strong,
+html[data-theme="dark"] em,
+html[data-theme="dark"] small {
+  color: #f5efe6 !important;
+}
+
+/* 인라인 배경색 강제 변경 */
+html[data-theme="dark"] div[style],
+html[data-theme="dark"] section[style],
+html[data-theme="dark"] article[style],
+html[data-theme="dark"] aside[style],
+html[data-theme="dark"] header[style],
+html[data-theme="dark"] footer[style],
+html[data-theme="dark"] main[style],
+html[data-theme="dark"] nav[style] {
+  background-color: #3d3530 !important;
+}
+
+/* 강조 색상 유지 */
+html[data-theme="dark"] [style*="color: #c9a876"],
+html[data-theme="dark"] [style*="color:#c9a876"] {
+  color: #d4b896 !important;
+}
+
+/* 버튼 색상 */
+html[data-theme="dark"] button {
+  color: #f5efe6 !important;
+}
+
+/* 알림 팝업, 드롭다운 */
+html[data-theme="dark"] .notification-popup,
+html[data-theme="dark"] .notification-popup *,
+html[data-theme="dark"] .dropdown-menu,
+html[data-theme="dark"] .dropdown-menu * {
+  background-color: #3d3530 !important;
+  color: #f5efe6 !important;
+}
+
+/* 카드, 박스 */
+html[data-theme="dark"] .card,
+html[data-theme="dark"] .box,
+html[data-theme="dark"] .panel,
+html[data-theme="dark"] .modal,
+html[data-theme="dark"] .popup {
+  background-color: #3d3530 !important;
+  color: #f5efe6 !important;
+}
+
+/* ===== 지도 페이지는 다크모드 완전 제외 ===== */
+html[data-theme="dark"] .map-page-container {
+  background: #f5f5f5 !important;
+  color: #333 !important;
+}
+
+html[data-theme="dark"] .map-page-container .map-section {
+  background: transparent !important;
+}
+
+html[data-theme="dark"] .map-page-container .kakao-map-wrapper {
+  background: transparent !important;
+}
+
+html[data-theme="dark"] .map-page-container #map {
+  filter: none !important;
+}
+
+html[data-theme="dark"] .map-page-container .map-back-btn {
+  background: white !important;
+  color: #666 !important;
+}
+
+html[data-theme="dark"] .map-page-container .search-current-location-btn {
+  background: white !important;
+  color: #c9a876 !important;
+}

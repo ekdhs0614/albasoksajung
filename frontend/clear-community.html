@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>커뮤니티 데이터 초기화</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 600px;
+      margin: 50px auto;
+      padding: 20px;
+      text-align: center;
+    }
+    button {
+      padding: 15px 30px;
+      font-size: 16px;
+      background: #c9a876;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      margin: 10px;
+    }
+    button:hover {
+      background: #b89968;
+    }
+    .success {
+      color: #4CAF50;
+      margin-top: 20px;
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+  <h1>🧹 커뮤니티 데이터 초기화</h1>
+  <p>속닥속닥과 쫑알쫑알의 모든 게시글을 삭제합니다.</p>
+  
+  <button onclick="clearCommunityData()">속닥속닥 초기화</button>
+  <button onclick="clearOwnerCommunityData()">쫑알쫑알 초기화</button>
+  <button onclick="clearAllCommunityData()">모두 초기화</button>
+  
+  <div id="result"></div>
+
+  <script>
+    function clearCommunityData() {
+      localStorage.removeItem('communityPosts');
+      document.getElementById('result').innerHTML = '<p class="success">✅ 속닥속닥 데이터가 삭제되었습니다!</p>';
+      setTimeout(() => {
+        window.location.href = '/';
+      }, 1500);
+    }
+
+    function clearOwnerCommunityData() {
+      localStorage.removeItem('ownerCommunityPosts');
+      document.getElementById('result').innerHTML = '<p class="success">✅ 쫑알쫑알 데이터가 삭제되었습니다!</p>';
+      setTimeout(() => {
+        window.location.href = '/';
+      }, 1500);
+    }
+
+    function clearAllCommunityData() {
+      localStorage.removeItem('communityPosts');
+      localStorage.removeItem('ownerCommunityPosts');
+      document.getElementById('result').innerHTML = '<p class="success">✅ 모든 커뮤니티 데이터가 삭제되었습니다!</p>';
+      setTimeout(() => {
+        window.location.href = '/';
+      }, 1500);
+    }
+  </script>
+</body>
+</html>

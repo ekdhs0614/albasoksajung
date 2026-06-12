@@ -1,0 +1,222 @@
+.scam-reviews-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.scam-reviews-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.scam-reviews-header h1 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #333;
+  margin: 0 0 12px 0;
+}
+
+.scam-reviews-header p {
+  font-size: 16px;
+  color: #999;
+  margin: 0;
+}
+
+.scam-reviews-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  gap: 20px;
+}
+
+.sort-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.sort-btn {
+  padding: 10px 20px;
+  border: 1px solid #ddd;
+  background: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  color: #666;
+}
+
+.sort-btn:hover {
+  border-color: #ff6b35;
+  color: #ff6b35;
+}
+
+.sort-btn.active {
+  background: #ff6b35;
+  color: white;
+  border-color: #ff6b35;
+}
+
+.write-btn {
+  padding: 10px 24px;
+  background: #ff6b35;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.write-btn:hover {
+  background: #e55a24;
+  transform: translateY(-2px);
+}
+
+.scam-reviews-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.scam-review-card {
+  background: white;
+  border: 1px solid #f0f0f0;
+  border-radius: 12px;
+  padding: 24px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.scam-review-card:hover {
+  border-color: #ff6b35;
+  box-shadow: 0 4px 16px rgba(255, 107, 53, 0.1);
+  transform: translateY(-2px);
+}
+
+.review-card-header {
+  margin-bottom: 16px;
+}
+
+.review-title-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.review-shop-name {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+  margin: 0;
+  flex: 1;
+}
+
+.review-rating {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+}
+
+.rating-text {
+  font-size: 12px;
+  color: #ff6b35;
+  font-weight: 600;
+}
+
+.review-meta {
+  display: flex;
+  gap: 16px;
+  font-size: 12px;
+  color: #999;
+}
+
+.review-author {
+  font-weight: 500;
+}
+
+.review-date {
+  color: #ccc;
+}
+
+.review-content {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.6;
+  margin: 0 0 16px 0;
+  padding: 16px;
+  background: #f9f9f9;
+  border-left: 4px solid #ff6b35;
+  border-radius: 4px;
+}
+
+.review-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 16px;
+  border-top: 1px solid #f0f0f0;
+}
+
+.review-stats {
+  display: flex;
+  gap: 16px;
+}
+
+.stat-btn {
+  padding: 8px 12px;
+  background: #f5f5f5;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  color: #666;
+  transition: all 0.3s ease;
+  font-family: inherit;
+}
+
+.stat-btn:hover {
+  background: #ff6b35;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .scam-reviews-container {
+    padding: 20px 16px;
+  }
+
+  .scam-reviews-header h1 {
+    font-size: 28px;
+  }
+
+  .scam-reviews-controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .sort-buttons {
+    width: 100%;
+  }
+
+  .sort-btn {
+    flex: 1;
+  }
+
+  .write-btn {
+    width: 100%;
+  }
+
+  .review-title-section {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .review-meta {
+    flex-direction: column;
+    gap: 4px;
+  }
+}

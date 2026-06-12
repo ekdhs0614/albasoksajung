@@ -1,0 +1,256 @@
+.job-application-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5ede3 0%, #f0e6d8 100%);
+  padding: 40px 20px;
+}
+
+.application-wrapper {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* 헤더 */
+.application-header {
+  background: white;
+  border-radius: 16px;
+  padding: 30px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  position: relative;
+}
+
+.header-top {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.back-btn,
+.info-btn {
+  padding: 8px 14px;
+  background: white;
+  border: 2px solid #e0d0c0;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #666;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+.back-btn:hover,
+.info-btn:hover {
+  border-color: #c9a876;
+  color: #c9a876;
+  transform: translateX(-4px);
+}
+
+.info-btn {
+  border-color: #c9a876;
+  color: #c9a876;
+}
+
+.info-btn:hover {
+  background: #faf8f5;
+}
+
+.application-header h1 {
+  margin: 15px 0 8px 0;
+  font-size: 28px;
+  font-weight: 700;
+  color: #333;
+}
+
+.application-header p {
+  margin: 0;
+  font-size: 14px;
+  color: #999;
+}
+
+/* 폼 */
+.application-form {
+  background: white;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* 섹션 */
+.form-section {
+  margin-bottom: 30px;
+}
+
+.form-section:last-of-type {
+  margin-bottom: 30px;
+}
+
+.form-section h2 {
+  margin: 0 0 20px 0;
+  font-size: 16px;
+  font-weight: 700;
+  color: #333;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.section-subtitle {
+  margin: 0 0 15px 0;
+  font-size: 13px;
+  color: #999;
+}
+
+/* 폼 그룹 */
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group:last-child {
+  margin-bottom: 0;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* 입력 필드 */
+.form-input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #e0d0c0;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: inherit;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #c9a876;
+  box-shadow: 0 0 0 3px rgba(201, 168, 118, 0.1);
+}
+
+.form-input.disabled {
+  background: #f9f9f9;
+  color: #666;
+  cursor: not-allowed;
+}
+
+/* 텍스트 에어리어 */
+.form-textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #e0d0c0;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: inherit;
+  resize: vertical;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+  line-height: 1.6;
+}
+
+.form-textarea:focus {
+  outline: none;
+  border-color: #c9a876;
+  box-shadow: 0 0 0 3px rgba(201, 168, 118, 0.1);
+}
+
+/* 글자 수 카운터 */
+.char-count {
+  display: block;
+  margin-top: 6px;
+  font-size: 12px;
+  color: #999;
+  text-align: right;
+}
+
+/* 제출 버튼 */
+.submit-btn {
+  width: 100%;
+  padding: 14px 24px;
+  background: linear-gradient(135deg, #c9a876 0%, #b89968 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(201, 168, 118, 0.2);
+  margin-top: 10px;
+}
+
+.submit-btn:hover:not(:disabled) {
+  background: linear-gradient(135deg, #b89968 0%, #a68860 100%);
+  box-shadow: 0 4px 12px rgba(201, 168, 118, 0.3);
+  transform: translateY(-2px);
+}
+
+.submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* JobApplication 다크모드 */
+[data-theme="dark"] .application-header h1 {
+  color: #333 !important;
+}
+
+[data-theme="dark"] .application-header p {
+  color: #999 !important;
+}
+
+[data-theme="dark"] .form-section h2 {
+  color: #333 !important;
+}
+
+[data-theme="dark"] .section-subtitle {
+  color: #999 !important;
+}
+
+[data-theme="dark"] .form-group label {
+  color: #333 !important;
+}
+
+[data-theme="dark"] .char-count {
+  color: #999 !important;
+}
+
+/* 반응형 */
+@media (max-width: 768px) {
+  .job-application-container {
+    padding: 20px 16px;
+  }
+
+  .application-wrapper {
+    margin: 0;
+  }
+
+  .application-header {
+    padding: 20px;
+    margin-bottom: 20px;
+  }
+
+  .application-header h1 {
+    font-size: 24px;
+  }
+
+  .application-form {
+    padding: 20px;
+  }
+
+  .form-section {
+    margin-bottom: 20px;
+  }
+
+  .form-group {
+    margin-bottom: 15px;
+  }
+}

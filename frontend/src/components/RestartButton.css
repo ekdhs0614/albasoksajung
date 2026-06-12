@@ -1,0 +1,121 @@
+.restart-button-container {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.restart-button {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 25px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.restart-button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+}
+
+.restart-button:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.restart-button.restarting {
+  background: linear-gradient(135deg, #a8a8a8 0%, #6e6e6e 100%);
+  cursor: not-allowed;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+.restart-button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.restart-message {
+  background: white;
+  padding: 10px 16px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  font-size: 13px;
+  max-width: 300px;
+  word-wrap: break-word;
+  animation: slideIn 0.3s ease;
+}
+
+.restart-message.success {
+  color: #28a745;
+  border-left: 4px solid #28a745;
+}
+
+.restart-message.error {
+  color: #dc3545;
+  border-left: 4px solid #dc3545;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* 다크모드 대응 */
+[data-theme="dark"] .restart-message {
+  background: #2d3748;
+  color: #f5efe6;
+}
+
+[data-theme="dark"] .restart-message.success {
+  color: #48bb78;
+  border-left-color: #48bb78;
+}
+
+[data-theme="dark"] .restart-message.error {
+  color: #fc8181;
+  border-left-color: #fc8181;
+}
+
+/* 모바일 대응 */
+@media (max-width: 768px) {
+  .restart-button-container {
+    bottom: 20px;
+    right: 20px;
+  }
+
+  .restart-button {
+    padding: 10px 20px;
+    font-size: 13px;
+  }
+
+  .restart-message {
+    max-width: 250px;
+    font-size: 12px;
+  }
+}

@@ -1,0 +1,912 @@
+.review-detail-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5ede3 0%, #f0e6d8 100%);
+  padding: 40px 20px;
+}
+
+.detail-wrapper {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* 헤더 */
+.detail-header {
+  margin-bottom: 30px;
+}
+
+.back-button {
+  padding: 10px 16px;
+  background: white;
+  border: 2px solid #e0d0c0;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #666;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.back-button:hover {
+  border-color: #c9a876;
+  color: #c9a876;
+  transform: translateX(-4px);
+}
+
+/* 후기 본문 */
+.review-article {
+  background: white;
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  margin-bottom: 30px;
+}
+
+.review-header {
+  margin-bottom: 30px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid #f0e6d8;
+}
+
+.shop-info-section {
+  margin-bottom: 16px;
+}
+
+.shop-name-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.shop-name {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+  color: #333;
+}
+
+.shop-info-toggle {
+  padding: 0;
+  background: transparent;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #c9a876;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.shop-info-toggle:hover {
+  color: #b89968;
+  transform: translateX(4px);
+}
+
+.rating-section {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.stars {
+  font-size: 18px;
+}
+
+.rating-text {
+  font-size: 16px;
+  color: #c9a876;
+  font-weight: 600;
+}
+
+.review-meta {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.meta-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.meta-label {
+  color: #999;
+  font-weight: 500;
+}
+
+.meta-value {
+  color: #333;
+  font-weight: 600;
+}
+
+/* 후기 내용 */
+.review-content {
+  margin-bottom: 30px;
+  line-height: 1.8;
+}
+
+.review-content p {
+  margin: 0;
+  font-size: 16px;
+  color: #555;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+/* 키워드 */
+.review-keywords {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.keyword-tag {
+  font-size: 12px;
+  background: #c9a876;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 16px;
+  font-weight: 600;
+}
+
+[data-theme="dark"] .keyword-tag {
+  background: #c9a876 !important;
+  color: white !important;
+}
+
+/* 매장 정보 패널 */
+.shop-info-panel {
+  margin-top: 20px;
+  padding: 24px;
+  background: #f9f6f2;
+  border-radius: 12px;
+  border: 2px solid #e0d0c0;
+}
+
+.shop-info-header {
+  margin-bottom: 20px;
+}
+
+.shop-info-header h3 {
+  margin: 0;
+  font-size: 20px;
+  color: #333;
+  font-weight: 700;
+}
+
+/* 지도 */
+.shop-map {
+  margin-bottom: 24px;
+}
+
+.map-placeholder {
+  background: linear-gradient(135deg, #e8dcc8 0%, #d4c4b0 100%);
+  border-radius: 12px;
+  padding: 40px 20px;
+  text-align: center;
+  border: 2px dashed #c9a876;
+}
+
+.map-icon {
+  font-size: 48px;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.map-text {
+  margin: 0 0 8px 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+}
+
+.map-address {
+  margin: 0;
+  font-size: 14px;
+  color: #666;
+}
+
+/* 다른 후기 섹션 */
+.shop-reviews-section {
+  margin-bottom: 24px;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+}
+
+.shop-reviews-section h4 {
+  margin: 0 0 16px 0;
+  font-size: 16px;
+  font-weight: 700;
+  color: #333;
+}
+
+.shop-reviews-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.shop-review-item {
+  padding: 12px;
+  background: #fafafa;
+  border-radius: 8px;
+  border-left: 3px solid #c9a876;
+}
+
+.shop-review-rating {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.shop-review-text {
+  margin: 0 0 6px 0;
+  font-size: 14px;
+  color: #555;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.shop-review-date {
+  font-size: 12px;
+  color: #999;
+}
+
+.more-reviews-btn {
+  width: 100%;
+  padding: 10px;
+  background: #f5ede3;
+  border: 2px solid #e0d0c0;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #c9a876;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.more-reviews-btn:hover {
+  background: #c9a876;
+  color: white;
+  border-color: #c9a876;
+}
+
+/* 공고 중인 알바 섹션 */
+.shop-jobs-section {
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+}
+
+.shop-jobs-section h4 {
+  margin: 0 0 16px 0;
+  font-size: 16px;
+  font-weight: 700;
+  color: #333;
+}
+
+.shop-jobs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.shop-job-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  background: #fafafa;
+  border-radius: 8px;
+  border: 2px solid #e0d0c0;
+  transition: all 0.3s ease;
+}
+
+.shop-job-item:hover {
+  border-color: #c9a876;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(201, 168, 118, 0.2);
+}
+
+.job-badge {
+  padding: 4px 12px;
+  background: #c9a876;
+  color: white;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.job-badge.urgent {
+  background: #e74c3c;
+}
+
+.job-info {
+  flex: 1;
+}
+
+.job-position {
+  margin: 0 0 4px 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: #333;
+}
+
+.job-wage {
+  margin: 0 0 4px 0;
+  font-size: 14px;
+  color: #c9a876;
+  font-weight: 600;
+}
+
+.job-time {
+  margin: 0;
+  font-size: 13px;
+  color: #666;
+}
+
+.job-apply-btn {
+  padding: 10px 20px;
+  background: linear-gradient(135deg, #c9a876 0%, #b89968 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.job-apply-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(201, 168, 118, 0.4);
+}
+
+/* 액션 버튼 */
+.review-actions {
+  display: flex;
+  gap: 12px;
+  padding-top: 20px;
+  border-top: 1px solid #f0e6d8;
+}
+
+.action-btn {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 16px;
+  background: #f5ede3;
+  border: 2px solid #e0d0c0;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #666;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.action-btn:hover {
+  border-color: #c9a876;
+  color: #c9a876;
+  background: white;
+}
+
+.action-btn.active {
+  background: linear-gradient(135deg, #c9a876 0%, #b89968 100%);
+  border-color: #c9a876;
+  color: white;
+}
+
+.action-icon {
+  font-size: 16px;
+}
+
+.action-count {
+  font-size: 13px;
+}
+
+/* Q&A 섹션 */
+.comments-section {
+  background: white;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.comments-title {
+  margin: 0 0 24px 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: #333;
+}
+
+/* Q&A 아이템 */
+.qna-item {
+  margin-bottom: 30px;
+  padding: 20px;
+  background: #fafafa;
+  border-radius: 12px;
+  border: 1px solid #f0e6d8;
+}
+
+/* Q&A 아이템 다크모드 - 모든 글씨 검정색 */
+[data-theme="dark"] .qna-item * {
+  color: #333 !important;
+}
+
+[data-theme="dark"] .qna-item {
+  background: white !important;
+  border-color: #ddd !important;
+}
+
+.question-wrapper {
+  margin-bottom: 0;
+}
+
+.answer-wrapper {
+  margin-top: 16px;
+  margin-left: 24px;
+  padding-left: 16px;
+  border-left: 3px solid #c9a876;
+}
+
+.answer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.answer-author {
+  font-size: 13px;
+  font-weight: 600;
+  color: #c9a876;
+}
+
+.answer-date {
+  font-size: 12px;
+  color: #999;
+}
+
+.answer-content {
+  margin: 0;
+  font-size: 14px;
+  color: #555;
+  line-height: 1.6;
+}
+
+.answer-btn {
+  margin-top: 12px;
+  padding: 8px 16px;
+  background: #c9a876;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.answer-btn:hover {
+  background: #b89968;
+  transform: translateY(-1px);
+}
+
+.answer-form {
+  margin-top: 12px;
+  margin-left: 24px;
+  padding-left: 16px;
+  border-left: 3px solid #c9a876;
+}
+
+.answer-textarea {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #e0d0c0;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: inherit;
+  resize: vertical;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+}
+
+.answer-textarea:focus {
+  outline: none;
+  border-color: #c9a876;
+  box-shadow: 0 0 0 3px rgba(201, 168, 118, 0.1);
+}
+
+.answer-form-buttons {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.submit-answer-btn {
+  padding: 8px 16px;
+  background: #c9a876;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.submit-answer-btn:hover:not(:disabled) {
+  background: #b89968;
+}
+
+.submit-answer-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.cancel-answer-btn {
+  padding: 8px 16px;
+  background: #f0e6d8;
+  color: #666;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.cancel-answer-btn:hover {
+  background: #e0d0c0;
+}
+
+/* 댓글 작성 폼 */
+.comment-form {
+  margin-bottom: 30px;
+  padding-bottom: 30px;
+  border-bottom: 2px solid #f0e6d8;
+}
+
+.comment-textarea {
+  width: 100%;
+  padding: 12px 16px;
+  border: 2px solid #e0d0c0;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: inherit;
+  resize: vertical;
+  transition: all 0.3s ease;
+  margin-bottom: 12px;
+  color: #333;
+}
+
+.comment-textarea::placeholder {
+  color: #999;
+}
+
+.comment-textarea:focus {
+  outline: none;
+  border-color: #c9a876;
+  box-shadow: 0 0 0 3px rgba(201, 168, 118, 0.1);
+}
+
+/* 다크모드 textarea - 배경 유지, 글씨색만 어둡게 */
+[data-theme="dark"] .comment-textarea {
+  color: #1a1a1a !important;
+}
+
+[data-theme="dark"] .comment-textarea::placeholder {
+  color: #555 !important;
+}
+
+[data-theme="dark"] .answer-textarea {
+  color: #1a1a1a !important;
+}
+
+[data-theme="dark"] .answer-textarea::placeholder {
+  color: #555 !important;
+}
+
+.comment-submit-btn {
+  width: 100%;
+  padding: 12px 16px;
+  background: linear-gradient(135deg, #c9a876 0%, #b89968 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+[data-theme="dark"] .comment-submit-btn {
+  color: white !important;
+  opacity: 1 !important;
+}
+
+/* 다크모드 - comment-textarea 글씨 흰색 */
+[data-theme="dark"] .comment-textarea {
+  color: white !important;
+}
+
+[data-theme="dark"] .comment-textarea::placeholder {
+  color: #ccc !important;
+}
+
+.comment-submit-btn:hover:not(:disabled) {
+  background: linear-gradient(135deg, #b89968 0%, #a68860 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(201, 168, 118, 0.3);
+}
+
+.comment-submit-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* 댓글 목록 */
+.comments-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.comment-item {
+  padding: 16px;
+  background: #faf7f3;
+  border-radius: 8px;
+  border-left: 4px solid #c9a876;
+}
+
+.comment-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.comment-author {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+}
+
+.comment-date {
+  font-size: 12px;
+  color: #999;
+}
+
+.comment-content {
+  margin: 0 0 12px 0;
+  font-size: 14px;
+  color: #555;
+  line-height: 1.6;
+}
+
+.comment-footer {
+  display: flex;
+  gap: 12px;
+}
+
+.comment-like-btn {
+  padding: 6px 12px;
+  background: white;
+  border: 1px solid #e0d0c0;
+  border-radius: 6px;
+  font-size: 12px;
+  color: #666;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.comment-like-btn:hover {
+  border-color: #c9a876;
+  color: #c9a876;
+  background: #f5ede3;
+}
+
+/* 댓글 없음 */
+.no-comments {
+  padding: 40px 20px;
+  text-align: center;
+  background: #faf7f3;
+  border-radius: 8px;
+}
+
+.no-comments p {
+  margin: 0;
+  font-size: 14px;
+  color: #999;
+}
+
+/* 찾을 수 없음 */
+.not-found {
+  max-width: 600px;
+  margin: 60px auto;
+  text-align: center;
+  padding: 40px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.not-found h2 {
+  margin: 0 0 24px 0;
+  font-size: 22px;
+  color: #333;
+}
+
+.not-found .back-btn {
+  padding: 12px 24px;
+  background: linear-gradient(135deg, #c9a876 0%, #b89968 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.not-found .back-btn:hover {
+  background: linear-gradient(135deg, #b89968 0%, #a68860 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(201, 168, 118, 0.3);
+}
+
+/* 반응형 */
+@media (max-width: 768px) {
+  .review-detail-container {
+    padding: 20px 16px;
+  }
+
+  .review-article {
+    padding: 24px;
+  }
+
+  .shop-name {
+    font-size: 22px;
+  }
+
+  .comments-section {
+    padding: 20px;
+  }
+
+  .review-meta {
+    gap: 12px;
+  }
+
+  .meta-item {
+    font-size: 13px;
+  }
+
+  .action-btn {
+    padding: 10px 12px;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .shop-name {
+    font-size: 18px;
+  }
+
+  .review-actions {
+    gap: 8px;
+  }
+
+  .action-btn {
+    padding: 8px 10px;
+    font-size: 11px;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .action-text {
+    display: none;
+  }
+
+  .comment-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+}
+
+/* 후기 상세 페이지 다크모드 */
+[data-theme="dark"] .review-detail-container {
+  background: linear-gradient(135deg, #2c2620 0%, #3d3530 100%);
+}
+
+[data-theme="dark"] .review-article,
+[data-theme="dark"] .comments-section,
+[data-theme="dark"] .related-section {
+  background-color: #3d3530 !important;
+  border-color: #5d5550 !important;
+}
+
+/* 다크모드 - 모든 흰 배경 박스를 투명한 회색으로 */
+[data-theme="dark"] div[style*="background: white"],
+[data-theme="dark"] div[style*="background: #fff"],
+[data-theme="dark"] div[style*="background: #ffffff"],
+[data-theme="dark"] div[style*="background: rgb(255, 255, 255)"] {
+  background-color: rgba(200, 200, 200, 0.3) !important;
+}
+
+[data-theme="dark"] .qna-item {
+  background: rgba(200, 200, 200, 0.3) !important;
+}
+
+[data-theme="dark"] .comment-item {
+  background: rgba(200, 200, 200, 0.3) !important;
+}
+
+[data-theme="dark"] .back-button {
+  background-color: #3d3530 !important;
+  border-color: #5d5550 !important;
+}
+
+/* 다크모드 - 모든 텍스트 밝게 */
+[data-theme="dark"] .review-detail-container * {
+  color: #f5efe6 !important;
+}
+
+[data-theme="dark"] .review-detail-container h1,
+[data-theme="dark"] .review-detail-container h2,
+[data-theme="dark"] .review-detail-container h3,
+[data-theme="dark"] .review-detail-container h4,
+[data-theme="dark"] .review-detail-container h5,
+[data-theme="dark"] .review-detail-container p,
+[data-theme="dark"] .review-detail-container span,
+[data-theme="dark"] .review-detail-container div,
+[data-theme="dark"] .review-detail-container label,
+[data-theme="dark"] .review-detail-container a {
+  color: #f5efe6 !important;
+}
+
+[data-theme="dark"] .review-article *,
+[data-theme="dark"] .review-header *,
+[data-theme="dark"] .review-content *,
+[data-theme="dark"] .comments-section * {
+  color: #f5efe6 !important;
+}
+
+/* 흰 배경 요소들 다크 배경으로 변경 */
+[data-theme="dark"] div[style*="background: white"],
+[data-theme="dark"] div[style*="background: #fff"],
+[data-theme="dark"] div[style*="background: #ffffff"],
+[data-theme="dark"] div[style*="background: rgb(255, 255, 255)"] {
+  background-color: #3d3530 !important;
+}
+
+[data-theme="dark"] .comment-item {
+  background-color: #4d4540 !important;
+  border-color: #5d5550 !important;
+}
+
+[data-theme="dark"] .keyword-tag {
+  background-color: #c9a876 !important;
+  color: white !important;
+}
+
+[data-theme="dark"] .comments-title {
+  color: #f5efe6 !important;
+}
+
+[data-theme="dark"] .back-button:hover {
+  border-color: #c9a876 !important;
+  color: #c9a876 !important;
+}

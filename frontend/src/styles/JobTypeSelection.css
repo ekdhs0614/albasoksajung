@@ -1,0 +1,178 @@
+.job-type-selection-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5ede3 0%, #f0e6d8 100%);
+  padding: 40px 20px;
+}
+
+.selection-wrapper {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* 헤더 */
+.selection-header {
+  background: white;
+  border-radius: 16px;
+  padding: 30px;
+  margin-bottom: 40px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.back-btn {
+  padding: 8px 14px;
+  background: white;
+  border: 2px solid #e0d0c0;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #666;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-bottom: 15px;
+  display: inline-block;
+}
+
+.back-btn:hover {
+  border-color: #c9a876;
+  color: #c9a876;
+  transform: translateX(-4px);
+}
+
+.selection-header h1 {
+  margin: 15px 0 8px 0;
+  font-size: 28px;
+  font-weight: 700;
+  color: #333;
+}
+
+.shop-name {
+  margin: 0;
+  font-size: 14px;
+  color: #999;
+  font-weight: 500;
+}
+
+/* 지원 종류 그리드 */
+.job-types-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.job-type-card {
+  background: white;
+  border-radius: 16px;
+  padding: 30px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  border: 2px solid transparent;
+}
+
+.job-type-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+  border-color: #c9a876;
+}
+
+.job-type-card .icon {
+  font-size: 48px;
+  margin-bottom: 15px;
+  display: block;
+}
+
+.job-type-card h2 {
+  margin: 0 0 10px 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: #333;
+}
+
+.job-type-card p {
+  margin: 0 0 15px 0;
+  font-size: 14px;
+  color: #999;
+  line-height: 1.5;
+}
+
+.job-type-card .job-info-section {
+  background: #f9f9f9;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 15px;
+  display: flex;
+  gap: 12px;
+}
+
+.job-type-card .info-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  text-align: center;
+}
+
+.job-type-card .info-item .label {
+  font-size: 12px;
+  color: #999;
+  font-weight: 500;
+}
+
+.job-type-card .info-item .value {
+  font-size: 13px;
+  font-weight: 700;
+  color: #c9a876;
+}
+
+.select-btn {
+  padding: 12px 24px;
+  background: linear-gradient(135deg, #c9a876 0%, #b89968 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(201, 168, 118, 0.2);
+  width: 100%;
+}
+
+.select-btn:hover {
+  background: linear-gradient(135deg, #b89968 0%, #a68860 100%);
+  box-shadow: 0 4px 12px rgba(201, 168, 118, 0.3);
+}
+
+/* 반응형 */
+@media (max-width: 768px) {
+  .job-type-selection-container {
+    padding: 20px 16px;
+  }
+
+  .selection-header {
+    padding: 20px;
+    margin-bottom: 30px;
+  }
+
+  .selection-header h1 {
+    font-size: 24px;
+  }
+
+  .job-types-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .job-type-card {
+    padding: 20px;
+  }
+
+  .job-type-card .icon {
+    font-size: 40px;
+  }
+
+  .job-type-card h2 {
+    font-size: 16px;
+  }
+}

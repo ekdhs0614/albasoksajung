@@ -1,0 +1,67 @@
+/* 고객센터 페이지 다크모드 */
+[data-theme="dark"] .support-page {
+  background-color: #2c2620 !important;
+}
+
+[data-theme="dark"] .support-card {
+  background-color: #3d3530 !important;
+  border-color: #5d5550 !important;
+}
+
+[data-theme="dark"] .support-page h1,
+[data-theme="dark"] .support-page h2,
+[data-theme="dark"] .support-page h3,
+[data-theme="dark"] .support-page p,
+[data-theme="dark"] .support-page span,
+[data-theme="dark"] .support-page label,
+[data-theme="dark"] .support-page div {
+  color: #f5efe6 !important;
+  opacity: 1 !important;
+}
+
+[data-theme="dark"] .support-page input,
+[data-theme="dark"] .support-page textarea,
+[data-theme="dark"] .support-page select {
+  background-color: #4d4540 !important;
+  border-color: #6d6560 !important;
+  color: #f5efe6 !important;
+}
+
+[data-theme="dark"] .support-page input::placeholder,
+[data-theme="dark"] .support-page textarea::placeholder {
+  color: #a09080 !important;
+}
+
+[data-theme="dark"] .support-tab {
+  background-color: #3d3530 !important;
+  color: #f5efe6 !important;
+}
+
+[data-theme="dark"] .support-tab.active {
+  background-color: #c9a876 !important;
+}
+
+[data-theme="dark"] .faq-item {
+  background-color: #3d3530 !important;
+  border-color: #5d5550 !important;
+}
+
+[data-theme="dark"] .faq-item:hover {
+  background-color: #4d4540 !important;
+}
+
+[data-theme="dark"] .faq-answer {
+  background-color: #453d35 !important;
+  color: #c9b99a !important;
+}
+
+[data-theme="dark"] .chat-message.bot {
+  background-color: #4d4540 !important;
+  color: #f5efe6 !important;
+}
+
+[data-theme="dark"] .chat-input {
+  background-color: #4d4540 !important;
+  border-color: #6d6560 !important;
+  color: #f5efe6 !important;
+}

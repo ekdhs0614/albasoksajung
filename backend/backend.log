@@ -1,0 +1,45 @@
+🔄 MongoDB 연결 시도: mongodb://localhost:27017/albasoksajung
+✅ 서버 실행 중: http://0.0.0.0:5000
+✅ API: http://0.0.0.0:5000/api
+✅ MongoDB 연결 성공
+✅ 테스트 계정 이미 존재: alswls04161@gmail.com
+📝 회원가입 요청: {
+  name: '민수연',
+  email: 'ssw1253@naver.com',
+  age: '22',
+  gender: 'F',
+  role: 'worker'
+}
+✅ 회원가입 성공: ssw1253@naver.com
+📝 회원가입 요청: {
+  name: '민수연',
+  email: 'ssw1253@naver.com',
+  age: '23',
+  gender: 'F',
+  role: 'worker'
+}
+📝 회원가입 요청: {
+  name: '테스트유저',
+  email: 'newuser@test.com',
+  age: '25',
+  gender: 'M',
+  role: 'worker'
+}
+✅ 회원가입 성공: newuser@test.com
+🔐 로그인 요청: { email: 'ssw1253@naver.com', role: 'worker' }
+🔍 DB 역할: worker 요청 역할: USER
+✅ 로그인 성공: ssw1253@naver.com
+📝 회원가입 요청: {
+  name: '홍다온',
+  email: '0614ekdhs@naver.com',
+  age: '21',
+  gender: 'F',
+  role: 'owner'
+}
+✅ 회원가입 성공: 0614ekdhs@naver.com
+🔐 로그인 요청: { email: '0614ekdhs@naver.com', role: 'owner' }
+🔍 DB 역할: owner 요청 역할: OWNER
+✅ 로그인 성공: 0614ekdhs@naver.com
+🔐 로그인 요청: { email: '0614ekdhs@naver.com', role: 'worker' }
+🔍 DB 역할: owner 요청 역할: USER
+✅ 로그인 성공: 0614ekdhs@naver.com

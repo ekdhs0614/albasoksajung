@@ -1,0 +1,81 @@
+/* 통계 섹션 */
+.mypage-section.stats-section {
+  min-height: auto !important;
+  padding: 24px !important;
+  max-width: 1200px !important;
+  margin: 0 auto 30px !important;
+}
+
+.mypage-section.stats-section h2 {
+  margin: 0 0 20px 0 !important;
+  padding-bottom: 0 !important;
+  border-bottom: none !important;
+}
+
+.stats-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  gap: 0;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.stats-item {
+  flex: 1;
+  text-align: center;
+  padding: 0 16px !important;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin: 0 !important;
+}
+
+.stats-item:not(:last-child) {
+  border-right: 2px solid #ddd;
+}
+
+.stats-item:first-child {
+  padding-left: 0 !important;
+}
+
+.stats-item:last-child {
+  padding-right: 0 !important;
+}
+
+.stats-label {
+  font-size: 13px;
+  color: #999;
+  font-weight: 500;
+  display: block;
+}
+
+.stats-number {
+  font-size: 36px;
+  font-weight: 700;
+  color: #c9a876;
+  line-height: 1;
+  display: block;
+}
+
+.stats-divider {
+  display: none !important;
+}
+
+@media (max-width: 768px) {
+  .stats-box {
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .stats-item {
+    flex: 0 0 calc(50% - 8px);
+    padding: 16px !important;
+  }
+
+  .stats-item:not(:last-child) {
+    border-right: none;
+  }
+}

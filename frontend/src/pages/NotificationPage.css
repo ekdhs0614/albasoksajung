@@ -1,0 +1,205 @@
+.notification-page-container {
+  min-height: calc(100vh - 70px);
+  background: #f5f5f5;
+  padding: 30px 20px;
+}
+
+.notification-page-header {
+  max-width: 1200px;
+  margin: 0 auto 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.notification-page-header h1 {
+  margin: 0;
+  font-size: 28px;
+  color: #333;
+}
+
+/* 알림 목록 */
+.notification-page-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.notification-page-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.notification-page-item {
+  display: flex;
+  align-items: center;
+  padding: 20px 24px;
+  border-bottom: 1px solid #f0f0f0;
+  transition: all 0.3s ease;
+  gap: 16px;
+}
+
+.notification-page-item:hover {
+  background: #f9f9f9;
+}
+
+.notification-page-item:last-child {
+  border-bottom: none;
+}
+
+.notification-page-icon {
+  font-size: 28px;
+  min-width: 40px;
+  text-align: center;
+}
+
+.notification-page-details {
+  flex: 1;
+}
+
+.notification-page-title {
+  margin: 0 0 8px 0;
+  font-size: 15px;
+  color: #333;
+  font-weight: 600;
+}
+
+.notification-page-meta {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.notification-page-type {
+  display: inline-block;
+  padding: 4px 10px;
+  background: #f0f0f0;
+  color: #666;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.notification-page-time {
+  font-size: 12px;
+  color: #999;
+}
+
+.notification-page-action {
+  padding: 8px 16px;
+  background: #c9a876;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.notification-page-action:hover {
+  background: #b89968;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .notification-page-container {
+    padding: 20px 15px;
+  }
+
+  .notification-page-header {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .notification-page-item {
+    flex-wrap: wrap;
+    padding: 16px 12px;
+  }
+
+  .notification-page-icon {
+    flex-basis: 100%;
+  }
+
+  .notification-page-details {
+    flex-basis: calc(100% - 80px);
+  }
+
+  .notification-page-action {
+    flex-basis: auto;
+  }
+}
+
+/* 알림페이지 다크모드 */
+[data-theme="dark"] .notification-page-container {
+  background-color: #2c2620;
+}
+
+[data-theme="dark"] .notification-page-header,
+[data-theme="dark"] .notification-page-content {
+  background-color: #3d3530 !important;
+  border-color: #5d5550 !important;
+}
+
+[data-theme="dark"] .notification-page-type {
+  background: #f0f0f0 !important;
+  color: #000 !important;
+}
+
+[data-theme="dark"] .notification-page-meta span.notification-page-type {
+  color: #000 !important;
+}
+
+[data-theme="dark"] .notification-page-header h1,
+[data-theme="dark"] .notification-page-item h3,
+[data-theme="dark"] .notification-page-item p,
+[data-theme="dark"] .notification-page-item span,
+[data-theme="dark"] .notification-page-details h3,
+[data-theme="dark"] .notification-page-details p,
+[data-theme="dark"] .notification-page-time {
+  color: #f5efe6 !important;
+  opacity: 1 !important;
+}
+
+[data-theme="dark"] .notification-page-item {
+  background-color: #3d3530 !important;
+  border-color: #5d5550 !important;
+}
+
+[data-theme="dark"] .notification-page-item:hover {
+  background-color: #4d4540 !important;
+}
+
+[data-theme="dark"] .notification-page-item.unread {
+  background-color: #453d35 !important;
+}
+
+[data-theme="dark"] .notification-page-empty {
+  color: #c9b99a !important;
+}
+
+/* 알림 페이지 모든 텍스트 */
+[data-theme="dark"] .notification-page-container *,
+[data-theme="dark"] .notification-page-container div,
+[data-theme="dark"] .notification-page-container span,
+[data-theme="dark"] .notification-page-container p,
+[data-theme="dark"] .notification-page-container h1,
+[data-theme="dark"] .notification-page-container h2,
+[data-theme="dark"] .notification-page-container h3 {
+  color: #f5efe6 !important;
+}
+
+[data-theme="dark"] .notification-page-container .badge,
+[data-theme="dark"] .notification-page-container .tag {
+  background-color: #4d4540 !important;
+  color: #f5efe6 !important;
+}

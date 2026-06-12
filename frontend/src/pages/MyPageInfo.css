@@ -1,0 +1,41 @@
+/* 기본 정보 섹션 */
+.basic-info-section {
+  background: white;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  margin-bottom: 24px;
+}
+
+.basic-info-section h3 {
+  margin: 0 0 20px 0;
+  font-size: 16px;
+  color: #333;
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 12px;
+}
+
+.basic-info-row {
+  display: flex;
+  padding: 16px 0;
+  border-bottom: 1px solid #f0f0f0;
+  align-items: center;
+  gap: 16px;
+}
+
+.basic-info-row:last-child {
+  border-bottom: none;
+}
+
+.basic-info-label {
+  font-weight: 600;
+  color: #333;
+  min-width: 100px;
+  font-size: 14px;
+}
+
+.basic-info-value {
+  flex: 1;
+  color: #666;
+  font-size: 14px;
+}

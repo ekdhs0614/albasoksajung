@@ -1,0 +1,706 @@
+.work-reviews-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #f5f0e8 0%, #ede4d3 100%);
+  min-height: 100vh;
+}
+
+.work-reviews-header {
+  text-align: center;
+  margin-bottom: 40px;
+  padding: 30px;
+  background: linear-gradient(135deg, #c9a876 0%, #b89968 100%);
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.work-reviews-header h1 {
+  font-size: 2.5rem;
+  color: white;
+  margin: 0 0 15px 0;
+  font-weight: bold;
+}
+
+.work-reviews-header p {
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.95);
+  margin: 0;
+}
+
+/* 검색 및 필터 섹션 */
+.work-reviews-search-section {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  margin-bottom: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.search-box {
+  position: relative;
+  width: 100%;
+}
+
+.search-input {
+  width: 100%;
+  padding: 15px 45px 15px 20px;
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #c9a876;
+  box-shadow: 0 0 0 3px rgba(201, 168, 118, 0.1);
+}
+
+.clear-search-btn {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: #999;
+  font-size: 20px;
+  cursor: pointer;
+  padding: 5px;
+  transition: color 0.2s;
+}
+
+.clear-search-btn:hover {
+  color: #c9a876;
+}
+
+/* 카테고리 드롭다운 */
+.category-dropdown-section {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.category-label {
+  font-weight: 600;
+  color: #333;
+  font-size: 16px;
+  white-space: nowrap;
+}
+
+.category-dropdown-wrapper {
+  position: relative;
+  flex: 1;
+}
+
+.category-dropdown-btn {
+  width: 100%;
+  padding: 12px 20px;
+  background: white;
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: all 0.3s ease;
+  color: #333;
+}
+
+.category-dropdown-btn:hover {
+  border-color: #c9a876;
+  background: #fafafa;
+}
+
+.dropdown-emoji {
+  font-size: 20px;
+}
+
+.dropdown-text {
+  flex: 1;
+  text-align: left;
+}
+
+.dropdown-arrow {
+  font-size: 12px;
+  transition: transform 0.3s ease;
+  color: #999;
+}
+
+.dropdown-arrow.open {
+  transform: rotate(180deg);
+}
+
+.category-dropdown-menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  right: 0;
+  background: white;
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.category-dropdown-item {
+  width: 100%;
+  padding: 12px 20px;
+  background: none;
+  border: none;
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: all 0.2s ease;
+  color: #333;
+  font-size: 15px;
+}
+
+.category-dropdown-item:hover {
+  background: #f8f4ef;
+}
+
+.category-dropdown-item.active {
+  background: #c9a876;
+  color: white;
+  font-weight: 600;
+}
+
+.category-dropdown-item .item-emoji {
+  font-size: 18px;
+}
+
+.category-dropdown-item .item-text {
+  flex: 1;
+}
+
+.category-dropdown-item .checkmark {
+  color: white;
+  font-weight: bold;
+}
+
+/* 정렬 및 작성 버튼 */
+.work-reviews-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.sort-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.sort-btn {
+  padding: 10px 20px;
+  border: 2px solid #e0e0e0;
+  background: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: all 0.3s ease;
+  color: #666;
+  font-weight: 500;
+}
+
+.sort-btn:hover {
+  border-color: #c9a876;
+  color: #c9a876;
+}
+
+.sort-btn.active {
+  background: #c9a876;
+  color: white;
+  border-color: #c9a876;
+  font-weight: 600;
+}
+
+.write-btn {
+  padding: 10px 25px;
+  background: linear-gradient(135deg, #c9a876 0%, #b89968 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(201, 168, 118, 0.3);
+}
+
+.write-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(201, 168, 118, 0.4);
+}
+
+/* 검색 결과 정보 */
+.search-info {
+  background: white;
+  padding: 15px 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  border-left: 4px solid #c9a876;
+}
+
+.search-info p {
+  margin: 0;
+  color: #666;
+  font-size: 15px;
+}
+
+.search-info strong {
+  color: #c9a876;
+  font-weight: 600;
+}
+
+/* 후기 목록 */
+.work-reviews-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.work-review-card {
+  background: white;
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.work-review-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
+}
+
+.review-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.review-title-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.review-shop-name {
+  margin: 0;
+  font-size: 1.4rem;
+  color: #333;
+  font-weight: bold;
+}
+
+.review-category {
+  display: inline-block;
+  padding: 4px 12px;
+  background: #f8f4ef;
+  color: #c9a876;
+  border-radius: 15px;
+  font-size: 13px;
+  font-weight: 600;
+  width: fit-content;
+}
+
+.review-rating {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+}
+
+.rating-text {
+  color: #666;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.review-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 3px;
+}
+
+.review-author {
+  color: #666;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.review-date {
+  color: #999;
+  font-size: 11px;
+}
+
+.review-content {
+  margin: 0;
+  font-size: 13px;
+  color: #555;
+  line-height: 1.4;
+  flex-grow: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.review-footer {
+  border-top: 1px solid #f0f0f0;
+  padding-top: 6px;
+  margin-top: auto;
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+[data-theme="dark"] .review-footer {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.review-stats {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.stat {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  color: #999;
+  font-size: 12px;
+}
+
+/* Q&A 글씨 다크모드 - 검정색 */
+[data-theme="dark"] .review-card .stat {
+  color: #000 !important;
+  background: white !important;
+  padding: 4px 8px !important;
+  border-radius: 4px !important;
+}
+
+[data-theme="dark"] .review-card .review-footer {
+  border-top-color: #5d5550 !important;
+  background: white !important;
+  padding: 8px !important;
+  border-radius: 0 0 8px 8px !important;
+}
+
+[data-theme="dark"] .review-card .review-stats {
+  color: #000 !important;
+}
+
+[data-theme="dark"] .review-card .review-footer span {
+  color: #000 !important;
+}
+
+/* WorkReviews 다크모드 - 카드 스타일 */
+[data-theme="dark"] .work-review-card {
+  background: #f8f4ef !important;
+  border: 1px solid #e0d5c8 !important;
+}
+
+[data-theme="dark"] .work-review-card:hover {
+  background: #fff9f2 !important;
+}
+
+[data-theme="dark"] .work-reviews-list {
+  background: transparent !important;
+}
+
+/* WorkReviews 다크모드 */
+[data-theme="dark"] .category-label {
+  color: #333 !important;
+}
+
+[data-theme="dark"] .no-results-container h2 {
+  color: #333 !important;
+}
+
+[data-theme="dark"] .no-results-container p {
+  color: #333 !important;
+}
+
+/* 검색 결과 없음 */
+.no-results-container {
+  text-align: center;
+  padding: 60px 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.no-results-icon {
+  font-size: 4rem;
+  margin-bottom: 20px;
+}
+
+.no-results-container h2 {
+  color: #333;
+  margin-bottom: 15px;
+  font-size: 1.5rem;
+}
+
+.no-results-container p {
+  color: #666;
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.reset-search-btn {
+  padding: 12px 30px;
+  background: #c9a876;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.reset-search-btn:hover {
+  background: #b89968;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(201, 168, 118, 0.3);
+}
+
+/* 반응형 디자인 */
+@media (max-width: 768px) {
+  .work-reviews-header h1 {
+    font-size: 2rem;
+  }
+
+  .work-reviews-header p {
+    font-size: 1rem;
+  }
+
+  .work-reviews-controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .sort-buttons {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .write-btn {
+    width: 100%;
+  }
+
+  .category-dropdown-section {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .review-card-header {
+    flex-direction: column;
+  }
+
+  .review-meta {
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 480px) {
+  .work-reviews-container {
+    padding: 20px 15px;
+  }
+
+  .work-reviews-header {
+    padding: 20px;
+  }
+
+  .work-reviews-header h1 {
+    font-size: 1.7rem;
+  }
+
+  .work-review-card {
+    padding: 20px;
+  }
+
+  .review-shop-name {
+    font-size: 1.2rem;
+  }
+}
+
+/* 후기보기 페이지 다크모드 */
+[data-theme="dark"] .work-reviews-page {
+  background-color: #2c2620;
+}
+
+[data-theme="dark"] .work-reviews-container,
+[data-theme="dark"] .work-review-card,
+[data-theme="dark"] .filter-section,
+[data-theme="dark"] .search-box {
+  background-color: #3d3530 !important;
+  border-color: #5d5550 !important;
+}
+
+[data-theme="dark"] .work-reviews-page h1,
+[data-theme="dark"] .work-reviews-page h2,
+[data-theme="dark"] .work-reviews-page h3,
+[data-theme="dark"] .work-reviews-page h4,
+[data-theme="dark"] .work-reviews-page p,
+[data-theme="dark"] .work-reviews-page span,
+[data-theme="dark"] .review-shop-name,
+[data-theme="dark"] .review-content,
+[data-theme="dark"] .review-author,
+[data-theme="dark"] .review-date,
+[data-theme="dark"] .review-rating {
+  color: #f5efe6 !important;
+  opacity: 1 !important;
+}
+
+[data-theme="dark"] .work-reviews-page input,
+[data-theme="dark"] .work-reviews-page select {
+  background-color: #4d4540 !important;
+  border-color: #6d6560 !important;
+  color: #f5efe6 !important;
+}
+
+[data-theme="dark"] .work-review-card:hover {
+  background-color: #4d4540 !important;
+}
+
+[data-theme="dark"] .keyword-tag {
+  background-color: #4d4540 !important;
+  color: #d4b896 !important;
+}
+
+/* 후기보기 페이지 - 모든 텍스트 진하게 */
+[data-theme="dark"] .work-reviews-page *,
+[data-theme="dark"] .work-reviews-container *,
+[data-theme="dark"] .work-review-card *,
+[data-theme="dark"] .work-reviews-page div,
+[data-theme="dark"] .work-reviews-page span,
+[data-theme="dark"] .work-reviews-page p,
+[data-theme="dark"] .work-reviews-page h1,
+[data-theme="dark"] .work-reviews-page h2,
+[data-theme="dark"] .work-reviews-page h3,
+[data-theme="dark"] .work-reviews-page h4,
+[data-theme="dark"] .work-reviews-page label {
+  color: #f5efe6 !important;
+}
+
+[data-theme="dark"] .work-review-card div,
+[data-theme="dark"] .work-review-card .review-info,
+[data-theme="dark"] .work-review-card .review-meta {
+  background-color: #4d4540 !important;
+  color: #f5efe6 !important;
+}
+
+[data-theme="dark"] .filter-section,
+[data-theme="dark"] .filter-section * {
+  background-color: #3d3530 !important;
+  color: #f5efe6 !important;
+}
+
+[data-theme="dark"] .filter-btn {
+  background-color: #4d4540 !important;
+  color: #f5efe6 !important;
+  border-color: #5d5550 !important;
+}
+
+[data-theme="dark"] .filter-btn.active {
+  background-color: #c9a876 !important;
+  color: white !important;
+}
+
+/* 후기 보기 페이지 - 전체 배경 및 카드 */
+[data-theme="dark"] .work-reviews-container {
+  background: linear-gradient(135deg, #2c2620 0%, #3d3530 100%) !important;
+}
+
+[data-theme="dark"] .work-reviews-search-section {
+  background-color: #3d3530 !important;
+}
+
+[data-theme="dark"] .work-review-card {
+  background-color: #3d3530 !important;
+  border-color: #5d5550 !important;
+}
+
+[data-theme="dark"] .work-review-card .review-details,
+[data-theme="dark"] .work-review-card .review-stats,
+[data-theme="dark"] .work-review-card .review-footer {
+  background-color: #4d4540 !important;
+}
+
+[data-theme="dark"] .category-filter button {
+  background-color: #4d4540 !important;
+  color: #f5efe6 !important;
+  border-color: #5d5550 !important;
+}
+
+[data-theme="dark"] .category-filter button.active {
+  background-color: #c9a876 !important;
+  color: white !important;
+}
+
+[data-theme="dark"] .sort-buttons button {
+  background-color: #4d4540 !important;
+  color: #f5efe6 !important;
+}
+
+[data-theme="dark"] .sort-buttons button.active {
+  background-color: #c9a876 !important;
+  color: white !important;
+}
+
+/* 후기 카드 모든 텍스트 */
+[data-theme="dark"] .work-review-card *,
+[data-theme="dark"] .work-review-card div,
+[data-theme="dark"] .work-review-card span,
+[data-theme="dark"] .work-review-card p,
+[data-theme="dark"] .work-review-card h3,
+[data-theme="dark"] .work-review-card h4,
+[data-theme="dark"] .work-review-card a {
+  color: #f5efe6 !important;
+}
+
+[data-theme="dark"] .work-reviews-container *,
+[data-theme="dark"] .work-reviews-search-section * {
+  color: #f5efe6 !important;
+}
+
+[data-theme="dark"] .work-review-card .badge,
+[data-theme="dark"] .work-review-card .category-badge {
+  background-color: #4d4540 !important;
+  color: #f5efe6 !important;
+}
+
+/* 후기 카드 - 카테고리 글씨색 변경 (별 위에 있는 부분) */
+[data-theme="dark"] .review-category {
+  background-color: #4d4540 !important;
+  color: #f5efe6 !important;
+}
+
+/* Q&A 부분 글씨 명확하게 */
+[data-theme="dark"] .qna-count,
+[data-theme="dark"] .review-qna {
+  color: #f5efe6 !important;
+}

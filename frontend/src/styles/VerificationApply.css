@@ -1,0 +1,349 @@
+/* 인증 신청 페이지 */
+.verification-apply-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5ede3 0%, #f0e6d8 100%);
+  padding: 40px 20px;
+  margin-top: 70px;
+}
+
+.verification-wrapper {
+  max-width: 600px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 16px;
+  padding: 40px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+}
+
+.verification-wrapper h1 {
+  margin: 0 0 8px 0;
+  font-size: 28px;
+  color: #333;
+  text-align: center;
+}
+
+.subtitle {
+  text-align: center;
+  color: #999;
+  margin: 0 0 30px 0;
+  font-size: 14px;
+}
+
+/* 알림 메시지 */
+.alert {
+  padding: 16px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  animation: slideDown 0.3s ease-out;
+}
+
+.alert-error {
+  background: #ffe0e0;
+  color: #d32f2f;
+  border-left: 4px solid #d32f2f;
+}
+
+.alert-success {
+  background: #e0ffe0;
+  color: #388e3c;
+  border-left: 4px solid #388e3c;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 폼 */
+.verification-form {
+  margin-bottom: 40px;
+}
+
+.form-group {
+  margin-bottom: 24px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 12px 16px;
+  border: 2px solid #e0d0c0;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  font-family: inherit;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: #c9a876;
+  box-shadow: 0 0 0 3px rgba(201, 168, 118, 0.1);
+}
+
+/* 파일 업로드 */
+.file-upload-area {
+  position: relative;
+  margin: 12px 0;
+}
+
+.file-input {
+  display: none;
+}
+
+.upload-label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  border: 2px dashed #e0d0c0;
+  border-radius: 8px;
+  background: #faf7f3;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.upload-label:hover {
+  border-color: #c9a876;
+  background: #f5ede3;
+}
+
+.upload-icon {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.upload-label p {
+  margin: 4px 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+}
+
+.upload-label span {
+  font-size: 12px;
+  color: #999;
+  margin-top: 4px;
+}
+
+.file-preview {
+  margin-top: 16px;
+  text-align: center;
+}
+
+.file-preview img {
+  max-width: 100%;
+  max-height: 200px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.file-info {
+  margin-top: 12px;
+  padding: 12px;
+  background: #f5f5f5;
+  border-radius: 8px;
+  font-size: 13px;
+  color: #666;
+}
+
+.file-info p {
+  margin: 4px 0;
+}
+
+.file-size {
+  color: #999;
+  font-size: 11px;
+}
+
+/* 버튼 */
+.form-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 32px;
+}
+
+.btn {
+  flex: 1;
+  padding: 14px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #c9a876 0%, #b89968 100%);
+  color: white;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: linear-gradient(135deg, #b89968 0%, #a68860 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(201, 168, 118, 0.3);
+}
+
+.btn-primary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-secondary {
+  background: #f0e6d8;
+  color: #666;
+}
+
+.btn-secondary:hover {
+  background: #e0d0c0;
+  color: #333;
+}
+
+/* 신청 목록 */
+.applications-section {
+  margin-top: 40px;
+  border-top: 2px solid #f0e6d8;
+  padding-top: 40px;
+}
+
+.applications-toggle {
+  display: block;
+  width: 100%;
+  padding: 16px;
+  background: linear-gradient(135deg, #f5ede3 0%, #f0e6d8 100%);
+  border: 1px solid #e0d0c0;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.applications-toggle:hover {
+  background: linear-gradient(135deg, #f0e6d8 0%, #e8dcc8 100%);
+}
+
+.applications-list {
+  margin-top: 16px;
+}
+
+.application-item {
+  padding: 16px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  background: white;
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.app-header h3 {
+  margin: 0;
+  font-size: 16px;
+  color: #333;
+}
+
+.app-status {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  background: #f5f5f5;
+}
+
+.app-details {
+  font-size: 13px;
+  color: #666;
+}
+
+.app-details p {
+  margin: 6px 0;
+}
+
+.app-details strong {
+  color: #333;
+}
+
+.rejection-reason {
+  margin-top: 12px;
+  padding: 12px;
+  background: #ffe0e0;
+  border-radius: 6px;
+  border-left: 3px solid #ff4444;
+}
+
+.rejection-reason p {
+  margin: 4px 0;
+  color: #d32f2f;
+}
+
+.approval-date {
+  margin-top: 8px;
+  color: #2196F3;
+}
+
+.no-applications {
+  text-align: center;
+  color: #999;
+  padding: 20px;
+}
+
+/* 다크모드 */
+[data-theme="dark"] .verification-wrapper {
+  background: white;
+}
+
+[data-theme="dark"] .verification-wrapper h1 {
+  color: #333;
+}
+
+[data-theme="dark"] .form-group label {
+  color: #333;
+}
+
+[data-theme="dark"] .applications-toggle {
+  background: linear-gradient(135deg, #f5ede3 0%, #f0e6d8 100%);
+  color: #333;
+}
+
+/* 반응형 */
+@media (max-width: 600px) {
+  .verification-wrapper {
+    padding: 24px;
+  }
+
+  .verification-wrapper h1 {
+    font-size: 22px;
+  }
+
+  .upload-label {
+    padding: 30px 16px;
+  }
+
+  .form-actions {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,253 @@
+.admin-approval-container {
+  min-height: calc(100vh - 70px);
+  background: linear-gradient(135deg, #f5ede3 0%, #f0e6d8 100%);
+  padding: 40px 20px;
+}
+
+.loading-screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100vh - 70px);
+  gap: 20px;
+}
+
+.loading-screen .spinner {
+  width: 50px;
+  height: 50px;
+  border: 4px solid #f0f0f0;
+  border-top: 4px solid #c9a876;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+.loading-screen p {
+  font-size: 16px;
+  color: #666;
+  font-weight: 500;
+}
+
+.admin-header {
+  max-width: 1000px;
+  margin: 0 auto 40px;
+  background: white;
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.admin-header h1 {
+  margin: 0 0 20px 0;
+  font-size: 28px;
+  font-weight: 700;
+  color: #333;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.reload-btn {
+  padding: 8px 12px;
+  background: #c9a876;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-left: auto;
+}
+
+.reload-btn:hover {
+  background: #b89968;
+  transform: rotate(180deg);
+}
+
+.stats {
+  display: flex;
+  gap: 20px;
+}
+
+.stat {
+  flex: 1;
+  padding: 15px;
+  background: #fafafa;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.stat-label {
+  display: block;
+  font-size: 13px;
+  color: #999;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.stat-value {
+  display: block;
+  font-size: 32px;
+  font-weight: 700;
+  color: #333;
+}
+
+.stat-value.pending {
+  color: #f57f17;
+}
+
+.stat-value.approved {
+  color: #2e7d32;
+}
+
+/* 관리자 섹션 */
+.admin-section {
+  max-width: 1000px;
+  margin: 0 auto 30px;
+  background: white;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.admin-section h2 {
+  margin: 0 0 20px 0;
+  font-size: 20px;
+  font-weight: 700;
+  color: #333;
+}
+
+.admin-section p.empty-message {
+  text-align: center;
+  color: #999;
+  padding: 40px 20px;
+  font-size: 14px;
+}
+
+/* 인증 카드 */
+.verifications-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.verification-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+  transition: all 0.3s ease;
+}
+
+.verification-card.pending-card {
+  background: #fffbf0;
+  border-left: 4px solid #f57f17;
+}
+
+.verification-card.pending-card:hover {
+  box-shadow: 0 2px 8px rgba(245, 127, 23, 0.1);
+}
+
+.verification-card.approved-card {
+  background: #f1f8f4;
+  border-left: 4px solid #2e7d32;
+}
+
+.cert-info h3 {
+  margin: 0 0 8px 0;
+  font-size: 16px;
+  font-weight: 700;
+  color: #333;
+}
+
+.cert-address {
+  margin: 0 0 6px 0;
+  font-size: 13px;
+  color: #666;
+}
+
+.cert-date {
+  margin: 0 0 6px 0;
+  font-size: 12px;
+  color: #999;
+}
+
+.cert-user {
+  margin: 0;
+  font-size: 11px;
+  color: #bbb;
+}
+
+/* 액션 버튼 */
+.cert-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-approve,
+.btn-reject {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-approve {
+  background: #4caf50;
+  color: white;
+}
+
+.btn-approve:hover {
+  background: #45a049;
+  box-shadow: 0 2px 6px rgba(76, 175, 80, 0.3);
+}
+
+.btn-reject {
+  background: #f44336;
+  color: white;
+}
+
+.btn-reject:hover {
+  background: #da190b;
+  box-shadow: 0 2px 6px rgba(244, 67, 54, 0.3);
+}
+
+/* 승인 배지 */
+.badge-approved {
+  display: inline-block;
+  padding: 6px 12px;
+  background: #4caf50;
+  color: white;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+/* 반응형 */
+@media (max-width: 768px) {
+  .verification-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .cert-actions {
+    width: 100%;
+    margin-top: 15px;
+  }
+
+  .btn-approve,
+  .btn-reject {
+    flex: 1;
+  }
+
+  .stats {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,391 @@
+.community-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5ede3 0%, #f0e6d8 100%);
+  padding: 40px 20px;
+}
+
+.community-header {
+  max-width: 1200px;
+  margin: 0 auto 40px;
+  text-align: center;
+}
+
+.community-header h1 {
+  margin: 0 0 8px 0;
+  font-size: 32px;
+  color: #333;
+}
+
+.community-header p {
+  margin: 0;
+  font-size: 15px;
+  color: #999;
+}
+
+/* 카테고리 필터 */
+.community-filter {
+  max-width: 1200px;
+  margin: 0 auto 20px;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.category-list {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* 정렬 필터 */
+.sort-filter {
+  max-width: 1200px;
+  margin: 0 auto 40px;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.sort-list {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.category-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  background: #f5ede3;
+  border: 2px solid #e0d0c0;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #666;
+}
+
+.category-emoji {
+  font-size: 14px;
+}
+
+.category-name {
+  display: inline;
+}
+
+.category-item:hover {
+  border-color: #c9a876;
+  color: #c9a876;
+  background: white;
+  transform: translateY(-2px);
+}
+
+.category-item.active {
+  background: linear-gradient(135deg, #c9a876 0%, #b89968 100%);
+  border-color: #c9a876;
+  color: white;
+  box-shadow: 0 4px 12px rgba(201, 168, 118, 0.3);
+}
+
+/* 정렬 드롭다운 */
+.sort-dropdown-wrapper {
+  position: fixed;
+  right: 30px;
+  top: 120px;
+  z-index: 100;
+}
+
+.sort-dropdown-btn {
+  padding: 8px 14px;
+  background: white;
+  border: 2px solid #c9a876;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #c9a876;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  min-width: 100px;
+  text-align: center;
+}
+
+.sort-dropdown-btn:hover {
+  background: #c9a876;
+  color: white;
+  box-shadow: 0 4px 12px rgba(201, 168, 118, 0.3);
+}
+
+.sort-dropdown-menu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  margin-top: 8px;
+  background: white;
+  border: 1px solid #e0d0c0;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  min-width: 140px;
+  overflow: hidden;
+  animation: dropdownSlide 0.2s ease;
+}
+
+@keyframes dropdownSlide {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.sort-dropdown-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 10px 14px;
+  background: white;
+  border: none;
+  font-size: 13px;
+  font-weight: 500;
+  color: #666;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-align: left;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.sort-dropdown-item:last-child {
+  border-bottom: none;
+}
+
+.sort-dropdown-item:hover {
+  background: #f5ede3;
+  color: #c9a876;
+  padding-left: 18px;
+}
+
+.sort-dropdown-item.active {
+  background: #c9a876;
+  color: white;
+  font-weight: 600;
+}
+
+.sort-emoji {
+  font-size: 14px;
+  flex-shrink: 0;
+}
+
+/* Community 페이지 다크모드 */
+[data-theme="dark"] .community-header h1 {
+  color: #f5efe6 !important;
+}
+
+[data-theme="dark"] .community-header p {
+  color: #ccc !important;
+}
+
+[data-theme="dark"] .post-card-title {
+  color: #333 !important;
+}
+
+[data-theme="dark"] .post-card-content {
+  color: #333 !important;
+}
+
+[data-theme="dark"] .post-card-footer {
+  color: #333 !important;
+}
+
+.sort-name {
+  flex: 1;
+}
+
+/* 게시글 컨테이너 */
+.posts-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.posts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+/* 게시글 카드 */
+.post-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+}
+
+.post-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.post-card-header {
+  margin-bottom: 12px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.post-card-title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  color: #333;
+  flex: 1;
+  line-height: 1.4;
+}
+
+.post-card-category {
+  font-size: 11px;
+  background: linear-gradient(135deg, #c9a876 0%, #b89968 100%);
+  color: white;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.post-card-content {
+  margin: 0 0 12px 0;
+  font-size: 13px;
+  color: #666;
+  line-height: 1.6;
+  flex-grow: 1;
+}
+
+.post-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 12px;
+  border-top: 1px solid #f0e6d8;
+  font-size: 12px;
+}
+
+.post-card-meta {
+  display: flex;
+  gap: 12px;
+}
+
+.meta {
+  color: #999;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.post-card-date {
+  color: #bbb;
+  font-size: 11px;
+}
+
+/* 게시글 없음 */
+.no-posts {
+  max-width: 600px;
+  margin: 60px auto;
+  text-align: center;
+  padding: 40px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.no-posts p {
+  margin: 0;
+  font-size: 16px;
+  color: #999;
+}
+
+/* 반응형 */
+@media (max-width: 768px) {
+  .community-container {
+    padding: 20px 16px;
+  }
+
+  .community-header h1 {
+    font-size: 24px;
+  }
+
+  .category-list {
+    justify-content: flex-start;
+    overflow-x: auto;
+    padding-bottom: 8px;
+  }
+
+  .category-item {
+    flex-shrink: 0;
+  }
+
+  .posts-grid {
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 16px;
+  }
+
+  .post-card {
+    padding: 16px;
+  }
+
+  .post-card-title {
+    font-size: 14px;
+  }
+
+  .post-card-content {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .posts-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .post-card-header {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .post-card-title {
+    font-size: 13px;
+  }
+
+  .post-card-category {
+    align-self: flex-start;
+  }
+
+  .category-list {
+    gap: 6px;
+  }
+
+  .category-item {
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+
+  .category-emoji {
+    font-size: 12px;
+  }
+}

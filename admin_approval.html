@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>인증 승인 도구</title>
+</head>
+<body>
+  <h1>인증 승인 도구</h1>
+  <button onclick="approveVerification()">메가커피 강남역점 승인하기</button>
+  <p id="status"></p>
+
+  <script>
+    function approveVerification() {
+      const userId = '69cfab4bfc69970c20d805dc';
+      const key = `userShopVerifications_${userId}`;
+      
+      // 현재 데이터 가져오기
+      const currentData = JSON.parse(localStorage.getItem(key) || '[]');
+      console.log('현재 인증 데이터:', currentData);
+      
+      // 메가커피 강남역점 찾아서 승인하기
+      const updated = currentData.map(cert => {
+        if (cert.shopName === '메가커피 강남역점') {
+          return { ...cert, status: 'approved' };
+        }
+        return cert;
+      });
+      
+      // 저장
+      localStorage.setItem(key, JSON.stringify(updated));
+      
+      document.getElementById('status').innerHTML = '✅ 메가커피 강남역점이 인증되었습니다!<br>페이지를 새로고침 하세요.';
+      console.log('승인 완료:', updated);
+    }
+  </script>
+</body>
+</html>

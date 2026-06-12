@@ -1,0 +1,18 @@
+}
+          ) : (
+            <p>선택한 카테고리에 후기가 없습니다.</p>
+          )}
+          <button
+            onClick={() => {
+              setSearchQuery('');
+              setSelectedCategory('전체');
+            }}
+            className="reset-search-btn"
+          >
+            검색 초기화
+          </button>
+          <p style={{ fontSize: '12px', color: '#999', marginTop: '20px' }}>
+            전체 후기 데이터: {allReviewsData.length}개<br />
+            전역 데이터: {globalReviewsData.length}개
+          </p>
+        </div>
